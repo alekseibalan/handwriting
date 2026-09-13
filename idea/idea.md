@@ -1,11 +1,10 @@
-### Disable splash screen
+### Disable splash screen, ISO 8601 dates
 
 Help - Edit Custom VM Options
 ```
 -Dnosplash=true
 -Duser.country=SE
 ```
-SE gives ISO 8601 dates in git history
 
 ### Fix code templates with missing newlines
 

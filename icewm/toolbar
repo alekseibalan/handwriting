@@ -1,10 +1,11 @@
 # /usr/share/icewm/toolbar
 
-prog "UXTerm" utilities-terminal uxterm
-prog "Midnight Commander" mc xterm -class mc -e mc
+prog "XTerm" utilities-terminal xterm -name campbell
+prog "Tango" utilities-x-terminal xterm
+prog "Midnight Commander" mc xterm -name mc -e mc
+prog "Nord" terminus xterm -name nord
+prog "CGA" cool-retro-term xterm -name cga
 prog "Calculator" calculator calculator
-prog "Nord" terminus xterm -class Nord
-prog "XTerm" utilities-x-terminal xterm
 prog "Explorer" folder-yellow pcmanfm-qt
 prog "Vivaldi" vivaldi /usr/bin/vivaldi-stable
 prog "Notepad" notepad notepad

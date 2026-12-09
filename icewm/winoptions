@@ -1,7 +1,3 @@
-xterm.UXTerm.icon: utilities-terminal
-xterm.XTerm.icon: utilities-x-terminal
-xterm.Nord.icon: terminus
-xterm.mc.icon: mc
 science.icon: science
 seq24.Seq24.icon: seq24
 pcmanfm-qt.pcmanfm-qt.icon: folder-yellow
@@ -17,3 +13,8 @@ XpdfReader.startMaximized: 1
 cloud.icon: cloud
 notepad.icon: notepad
 calculator.icon: calculator
+campbell.XTerm.icon: utilities-terminal
+xterm.XTerm.icon: utilities-x-terminal
+mc.XTerm.icon: mc
+nord.XTerm.icon: terminus
+cga.XTerm.icon: cool-retro-term
